@@ -1,3 +1,5 @@
+std 0.24.0 ct https://github.com/ct-pkg/std v0.24.0 sha256:c2a6fe667b643a975aef0b0d33f6f98f9731dee3f16917322d0c8f4111a6d114
+std 0.23.1 ct https://github.com/ct-pkg/std v0.23.1 sha256:654dd3b8e88db3ff38512c6abfc2092c883d0409ed00c4baa8dcc5ffbd6445d2
 std 0.23.0 ct https://github.com/ct-pkg/std v0.23.0 sha256:4f725c8bf97488fc0a32b33156b395149777a983ab5c7d227dcd8e1cca7ccfd7
 std 0.22.1 ct https://github.com/ct-pkg/std v0.22.1 sha256:10749b2957a8d42f602ce842644b6130020e0035bb503f64a37440f09edbda52
 std 0.22.0 ct https://github.com/ct-pkg/std v0.22.0 sha256:55ac73327921836f175b6dc2d7fa654ef857edb13dd8cee169a8a0221a80739c
